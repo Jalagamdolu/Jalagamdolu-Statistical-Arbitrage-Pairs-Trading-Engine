@@ -1,0 +1,35 @@
+# ============================================================
+# Statistical Arbitrage Pairs Trading Engine
+# Requirements — Phase 1: Data Collection
+#               Phase 2: Pair Selection & Cointegration
+# ============================================================
+
+# Core data and numerical libraries
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Market data downloader
+yfinance>=0.2.40
+
+# Optional but recommended for faster downloads
+requests>=2.31.0
+requests-cache>=1.1.0
+multitasking>=0.0.11
+
+# Useful for progress bars (used internally by yfinance)
+tqdm>=4.66.0
+
+# ------------------------------------------------------------------
+# Phase 2 – Pair Selection & Cointegration
+# ------------------------------------------------------------------
+
+# Statistical tests (Engle-Granger cointegration, ADF, etc.)
+statsmodels>=0.14.0
+
+# Visualisation
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Scientific computing (statsmodels dependency)
+scipy>=1.11.0
+

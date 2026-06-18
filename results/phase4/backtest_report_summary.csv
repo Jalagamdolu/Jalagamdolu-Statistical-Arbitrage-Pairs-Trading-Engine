@@ -1,0 +1,20 @@
+Section,Key,Value
+Performance Metric,Number of Trades,30
+Performance Metric,Win Rate (%),46.67
+Performance Metric,Loss Rate (%),53.33
+Performance Metric,Average Trade Return (%),-0.9766
+Performance Metric,Profit Factor,0.5372
+Performance Metric,Average Holding Period (Days),20.3
+Performance Metric,Total Net PnL (INR),-73242.26
+Performance Metric,Best Trade PnL (INR),25882.65
+Performance Metric,Worst Trade PnL (INR),-25624.99
+Performance Metric,Total Return (%),-7.3242
+Performance Metric,CAGR (%),-3.9714
+Performance Metric,Annualised Volatility (%),4.6904
+Performance Metric,Sharpe Ratio,-2.2263
+Performance Metric,Sortino Ratio,-2.8052
+Performance Metric,Maximum Drawdown (%),-9.6349
+Pair Performance,JSWSTEEL-TATASTEEL,"Net PnL=-10471.10, WinRate=57.1%, Trades=14"
+Pair Performance,HINDALCO-TATASTEEL,"Net PnL=-62771.16, WinRate=37.5%, Trades=16"
+Summary,Best Pair,JSWSTEEL-TATASTEEL
+Summary,Worst Pair,HINDALCO-TATASTEEL
